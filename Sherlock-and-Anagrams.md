@@ -26,7 +26,7 @@ so by the algorithm the following happens,
 Hence  no_of_anagrams_count = 6
 ```
 
-Simply if my substring is "j" and already two "j"'s were there, i can make 2 anagram pairs. So to add the no of anagram possibilities we have to add the previously_"j"_spotted_count to the total anagram_pairs_count
+Simply if my substring is `"j"` and already two `"j"'s` were there, i can make 2 anagram pairs. So to add the no of anagram possibilities we have to add the `previously_"j"_spotted_count` to the `total_anagram_pairs_count`
 
 ### Find if anagram
 
