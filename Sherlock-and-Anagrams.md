@@ -3,7 +3,7 @@
 ## Algorithm
 
 ```
-dict["san"] = 3 means that substring "san" was spotted thrice
+dict["san"] = 3 means that substring "san" was spotted thrice before
 ```
 
 1. Enumerate through all the substrings
